@@ -6,4 +6,4 @@ A camada de execução da  estrutura do aplicativo foi feita em Console Applicat
 
 
 ## **Arquivo executável**
-o executável do aplicativo está localizado na pasta "**Published**" localizado na estrutura do projeto aqui no GIT.
+O executável do aplicativo está localizado na pasta "**Published**" localizado na estrutura do projeto aqui no GIT.
