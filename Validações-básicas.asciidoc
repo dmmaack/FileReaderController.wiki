@@ -1,0 +1,30 @@
+### **Cliente**
+----
+"Client.Name", "O Nome contem menos de 3 caracteres."
+"Client.CNPJ", "Documento invalido"
+"Client.CNPJ","Informacao nao definida"
+"Client.BusinessArea","Informacao nao definida"
+----
+
+### **Vendedor**
+----
+"Salesman.Name", "O Nome contem menos de 3 caracteres."
+"Salesman.CPF", "Documento invalido"
+"Client.CPF","Informacao nao definida"
+----
+
+### **Vendas**
+----
+"SalesData.SalesmanName", "Informacao nao definida"
+"SalesData.salesmanName", "O Nome contem menos de 3 caracteres."
+----
+
+### **Na leitura do arquivo**
+----
+"FileReadSalesBase.FileName", "Nome do Arquivo contem menos de 3 caracteres."
+"FileReadSalesBase.FileName", "Sequencial do Nome do Arquivo fora do padrao"
+----
+
+
+
+
