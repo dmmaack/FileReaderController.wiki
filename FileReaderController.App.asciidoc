@@ -7,14 +7,22 @@ O caminho inicial está baseado no diretório padrão "**HOMEPATH**", porém os 
 
 O aplicativo informa quando começou o processamento e quantas vezes está sendo executado. Ao final de uma execução ele pergunta se o usuario quer parar com o processamento ou se deseja continuar.
 
-
-`> Processamento iniciado: 2`
-`> Sucess: False - Mensagem: Arquivos Inexistentes`
-`> Processamento finalizado.`
-`> Deseja encerrar o Aplicativo? (s/n):`
+----
+Processamento iniciado: 2
+Sucess: False - Mensagem: Arquivos Inexistentes
+Processamento finalizado.
+Deseja encerrar o Aplicativo? (s/n):
+----
 
 
 Caso queira encerrar a execução, aperte "s" no teclado e pressione [enter]. A janela voltará para o prompt de comando.
 Caso queira continuar, aperte "n" e pressione [enter], ou aguarde o tempo de espera que está configurado para 60000 milessegundos. Essa configuração também está localizada no arquivo "**appsettings.json**".
 
 ### **appsettings.json**
+----
+{
+  "ImportDirectoryInput": "\\data\\in",
+  "ImportDirectoryOutput": "\\data\\out",
+  "TimingToExecute" : "60000" 
+}
+----
